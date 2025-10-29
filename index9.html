@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        15.10.2025
+        Positions
+    </title>
+    <style>
+        div{
+            width: 200px;
+            height: 200px;
+            border: 5px solid black;
+            border-radius: 50%;
+            margin: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+        h1{
+            width: 400px;
+            height: 50px;
+            border: 5px solid black;
+            margin: 10px;
+        }
+        
+        .RelativUchun{
+            position: relative;
+            bottom: 0px;
+            left: 200px;
+            right: 0px;
+            width: 200px;
+            height: 50px;
+        }
+        .div2{
+            /* Static --- Odatiy - left, right ... orqali tegni siljitib bo'lmaydi */
+            position: static;
+            /* Absolute --- teg oldingi joyidan chiqadi, lekin egallagan maydoni yo'qoladi */
+            position: absolute;
+            /* top: 0px;*/
+            position: fixed;
+            /*left: 50px;*/
+            /*position: sticky;*/
+            /*top: 10px;*/
+            bottom: 0px;
+            right: 0px;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Bu h1</h1>
+    <div class="div2">
+        <br>
+        <b>Matn</b>
+    </div>
+    <h1 class="RelativUchun">Bu relativ h1</h1>
+
+
+
+
+
+
+
+
+
+    <h2 style="height: 1000px; color: white">asd</h2>
+</body>
+</html>
